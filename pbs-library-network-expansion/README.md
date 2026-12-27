@@ -15,6 +15,14 @@ Plan, implement, test and document the network expansion of a library moving to 
 
 See the [addressing scheme](./docs/addressing-scheme.md) and the [connectivity test results](./testing/connectivity-test.md).
 
+### Final logical topology (Assessment 3)
+
+![Final logical topology](./topology/sa3-logical.png)
+
+### Initial logical topology (Assessment 2)
+
+![Initial logical topology](./topology/sa2-logical.png)
+
 ## Key configuration
 
 - **VLAN segmentation:** six VLANs per building, separating customers, reception, BYOD devices, management and VoIP. A separate VLAN is used for the DMZ.
@@ -28,8 +36,9 @@ See the [addressing scheme](./docs/addressing-scheme.md) and the [connectivity t
 ## Repository structure
 
 - `docs/`: addressing scheme and requirements
+- `topology/`: logical topology diagrams
 - `testing/`: connectivity test results
-
+- 
 ## Results
 
 All ten connectivity tests between user devices, servers and network devices returned successful connections. Details are in [testing/connectivity-test.md](./testing/connectivity-test.md).
