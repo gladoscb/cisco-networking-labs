@@ -43,5 +43,4 @@ Projects were completed as part of my Cisco networking training. Scenarios are b
 ## Contact
 
 Open to networking and IT support roles in Australia.
-LinkedIn: [add your link]
 Email: luisfelipe115norte@gmail.com
