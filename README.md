@@ -30,7 +30,7 @@ cisco-networking-labs/
 └── pbs-library-network-expansion/
     ├── README.md          project overview and results
     ├── docs/              requirements and addressing scheme
-    ├── topology/          physical and logical topology diagrams
+    ├── topology/          logical topology diagrams
     ├── configs/           device configurations (passwords removed)
     ├── testing/           connectivity test results
     └── security/          ACLs and VPN policies
